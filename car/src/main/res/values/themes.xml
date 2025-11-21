@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.WeatherSampleApp" parent="Theme.AppCompat.Light.NoActionBar" />
+</resources>
