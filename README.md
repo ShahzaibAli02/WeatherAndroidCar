@@ -4,9 +4,9 @@ A weather application designed for car dashboard screens with a clean, dark UI o
 
 ## 📸 Screenshots
 
-<p align="center">
-  <img src="ss1.png" width="45%" />
-  <img src="ss2.png" width="45%" />
+<p >
+  <img src="ss1.png" width="100%" />
+  <img src="ss3.png" width="100%" />
 </p>
 
 ## ✨ Features
